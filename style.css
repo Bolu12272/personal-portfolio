@@ -1,0 +1,414 @@
+
+/* 1. CSS VARIABLES */
+
+:root {
+    --primary-color: #8b5cf6;
+    --secondary-color: #c4b5fd;
+    --background-color: #0f172a;
+    --card-color: #1e293b;
+    --text-color: #f8fafc;
+    --muted-color: #94a3b8;
+}
+
+/* 2. RESET DEFAULT STYLES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 3. GENERAL BODY STYLING */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* 4. GENERAL LINK STYLING */
+
+a {
+    text-decoration: none;
+    color: var(--secondary-color);
+}
+
+a:hover {
+    color: var(--primary-color);
+}
+
+/* NAVIGATION BAR */
+
+header {
+    background-color: var(--card-color);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+.nav-links {
+    list-style: none;
+
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: var(--text-color);
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary-color);
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 80vh;
+    padding: 80px 5%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.greeting {
+    color: var(--secondary-color);
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    color: var(--primary-color);
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.hero-text {
+    color: var(--muted-color);
+    max-width: 600px;
+    margin-bottom: 30px;
+    font-size: 17px;
+}
+
+/* HERO BUTTON */
+
+.btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+
+    padding: 12px 25px;
+    border-radius: 8px;
+
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #7c3aed;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* ABOUT SECTION */
+
+.about {
+    padding: 80px 10%;
+    text-align: center;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.about h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    color: var(--muted-color);
+    font-size: 17px;
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+
+/* PROJECTS SECTION */
+
+.projects {
+    padding: 80px 5%;
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+.projects h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.projects > p {
+    color: var(--muted-color);
+    margin-bottom: 35px;
+}
+
+/* CSS GRID */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* PROJECT CARDS */
+
+.project-card {
+    background-color: var(--card-color);
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+
+    text-align: left;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-card h3 {
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: var(--muted-color);
+    line-height: 1.7;
+}
+
+/* SKILLS SECTION */
+
+.skills {
+    padding: 80px 5%;
+    text-align: center;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.skills h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.skills > p {
+    color: var(--muted-color);
+    margin-bottom: 30px;
+}
+
+/* FLEXBOX SKILLS LIST */
+
+.skills-list {
+    list-style: none;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.skills-list li {
+    background-color: var(--card-color);
+    color: var(--secondary-color);
+
+    padding: 12px 25px;
+    border-radius: 8px;
+    border: 1px solid #334155;
+
+    font-weight: bold;
+}
+
+/* CONTACT SECTION */
+
+.contact {
+    padding: 80px 5%;
+    text-align: center;
+    max-width: 800px;
+    margin: auto;
+}
+
+.contact h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.contact > p {
+    color: var(--muted-color);
+    margin-bottom: 30px;
+}
+
+/* CONTACT FORM */
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: left;
+}
+
+.contact label {
+    font-weight: bold;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 15px;
+
+    background-color: var(--card-color);
+    color: var(--text-color);
+
+    border: 1px solid #475569;
+    border-radius: 8px;
+
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.contact textarea {
+    resize: vertical;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+    outline: 2px solid var(--primary-color);
+}
+
+.contact button {
+    background-color: var(--primary-color);
+    color: white;
+
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    background-color: #7c3aed;
+}
+
+/* FOOTER */
+
+.footer {
+    background-color: var(--card-color);
+    color: var(--muted-color);
+
+    text-align: center;
+    padding: 25px;
+}
+
+.footer p {
+    margin: 5px;
+}
+
+/* RESPONSIVE DESIGN */
+
+/* Tablets and smaller screens */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 50px;
+    }
+
+}
+
+/* Mobile phones */
+
+@media (max-width: 480px) {
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 60px 5%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero h2 {
+        font-size: 22px;
+    }
+
+    .hero-text {
+        font-size: 15px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about,
+    .projects,
+    .skills,
+    .contact {
+        padding: 50px 5%;
+    }
+
+}
