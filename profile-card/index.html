@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Profile</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .profile-card {
+            background-color: white;
+            width: 100%;
+            max-width: 400px;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+            text-align: center;
+        }
+
+        .profile-image {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background-color: #dbeafe;
+            margin: 0 auto 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #1e40af;
+            font-size: 16px;
+        }
+
+        h1 {
+            color: #1e3a8a;
+            margin-bottom: 10px;
+        }
+
+        .details {
+            margin: 15px 0;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        article {
+            background-color: #f8fafc;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        article h2 {
+            color: #1e3a8a;
+            margin-bottom: 10px;
+        }
+
+        article p {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        button {
+            background-color: #1e40af;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1e3a8a;
+        }
+
+        @media (max-width: 480px) {
+            .profile-card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="profile-card">
+
+        <div class="profile-image">
+            My Photo
+        </div>
+
+        <h1>Boluwatife Awosanya</h1>
+
+        <div class="details">
+            <p>Course: Information Technology</p>
+            <p>Email: boluwatifeawosanya8@gmail.com</p>
+            <p>Phone: 09061990632</p>
+        </div>
+
+        <article>
+            <h2>About Me</h2>
+
+            <p>
+                Hello! My name is Tife. I am an Information Technology student who enjoys learning about
+                technology, programming and web development.
+                I am passionate about improving my skills
+                and becoming a web developer.
+            </p>
+
+            <button>Contact Me</button>
+        </article>
+
+    </div>
+
+</body>
+</html>

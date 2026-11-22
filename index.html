@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tife | My Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 
@@ -22,6 +23,9 @@
         </ul>
 
     </nav>
+    <button id="theme-toggle" type="button">
+    Switch Theme
+</button>
 </header>
 
 <main>
@@ -103,6 +107,31 @@
 
 </section>
 
+<section id="api-projects">
+    <h2>Explore Posts</h2>
+    <p>Discover some interesting posts fetched from an API.</p>
+
+    <div class="api-controls">
+        <input 
+            type="text" 
+            id="search-input" 
+            placeholder="Search posts..."
+            aria-label="Search posts"
+        >
+
+        <select id="filter-select" aria-label="Filter posts">
+            <option value="all">All Posts</option>
+            <option value="1">User 1</option>
+            <option value="2">User 2</option>
+            <option value="3">User 3</option>
+        </select>
+    </div>
+
+    <p id="api-status" role="status">Loading posts...</p>
+
+    <div id="posts-container"></div>
+</section>
+
 <section class="skills" id="skills">
 
     <h2>My Skills</h2>
@@ -129,20 +158,23 @@
 
     <p>Have a question or project in mind? Send me a message!</p>
 
-    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
 
         <label for="name">Full Name:</label>
         <input type="text" id="name" name="name"
                placeholder="Enter your full name" required>
+               <small id="name-error" class="error-message"></small>
 
         <label for="email">Email Address:</label>
         <input type="email" id="email" name="email"
                placeholder="Enter your email" required>
+               <small id="email-error" class="error-message"></small>
 
         <label for="message">Your Message:</label>
         <textarea id="message" name="message"
                   rows="5" placeholder="Write your message"
                   required></textarea>
+                  <small id="message-error" class="error-message"></small>
 
         <button type="submit">Send Message</button>
 
