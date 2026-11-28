@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <header>
+    <div class="header-title">
+        <h1>🎓Student Management System</h1>
+        <p>Manage student information, registration and academic records in one place.</p>
+    </div>
+
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#add-student">Add Student</a>
+        <a href="#student-records">Student Records</a>
+    </nav>
+</header>
+
+    <section id="dashboard">
+        <header class="section-heading">
+    <h2>📊 Dashboard Overview</h2>
+</header>
+        <div class="stat-card total-card">
+            <div class="stat-icon">👥</div>
+            <h3>Total Students</h3>
+            <p id="total-students">0</p>
+        </div>
+       <div class="stat-card new-card">
+    <div class="stat-icon">🆕</div>
+    <h3>New Students</h3>
+    <p id="new-students">0</p>
+</div>
+        <div class="stat-card department-card">
+    <div class="stat-icon">🏢</div>
+    <h3>Departments</h3>
+    <p id="departments">0</p>
+</div>
+    </section>
+
+    <section id="add-student">
+       <header class="section-heading">
+    <h2>📝 Register a New Student</h2>
+</header>
+       <form id="add-student-form">
+            <label for="student-name">Name:</label>
+            <input type="text" id="student-name" name="student-name" required>
+
+            <label for="student-id">Student ID:</label>
+            <input type="text" id="student-id" name="student-id" required>
+
+            <label for="department">Department:</label>
+            <select id="department" name="department" required>
+                <option value="">Select Department</option>
+                <option value="Computer Science">Computer Science</option>
+                <option value="Information Technology">Information Technology</option>
+                <option value="Economics">Economics</option>
+                <option value="Accounting">Accounting</option>
+                <option value="Business Administration">Business Administration</option>
+            </select>
+
+            <label for="level">Level:</label>
+            <select id="level" name="level" required>
+                <option value="">Select Level</option>
+                <option value="100">100</option>
+                <option value="200">200</option>
+                <option value="300">300</option>
+                <option value="400">400</option>
+            </select>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+
+            <button type="submit">Register Student</button>
+        </form>
+
+        <section id="student-records">
+           <header class="section-heading">
+    <h2>📋 View Student Records</h2>
+</header>
+            <div>
+
+                <div>
+    <label for="search-student">Search Student:</label>
+    <input 
+        type="text" 
+        id="search-student" 
+        placeholder="Search by name or student ID"
+    >
+</div>
+                <label for="filter-department">Filter by Department:</label>
+                <select id="filter-department" name="filter-department">
+                    <option value="">All Departments</option>
+                    <option value="Computer Science">Computer Science</option>
+                    <option value="Information Technology">Information Technology</option>
+                    <option value="Economics">Economics</option>
+                    <option value="Accounting">Accounting</option>
+                    <option value="Business Administration">Business Administration</option>
+                </select>
+
+                <label for="filter-level">Filter by Level:</label>
+                <select id="filter-level" name="filter-level">
+                    <option value="">All Levels</option>
+                    <option value="100">100</option>
+                    <option value="200">200</option>
+                    <option value="300">300</option>
+                    <option value="400">400</option>
+                </select>
+
+                <button type="button" id="filter-button">Apply Filters</button>
+            </div>
+
+            <table id="students-table">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Student ID</th>
+                        <th>Department</th>
+                        <th>Level</th>
+                        <th>Email</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="students-table-body">
+    <tr>
+        <td>Ada Johnson</td>
+        <td>ST001</td>
+        <td>Computer Science</td>
+        <td>300</td>
+        <td>ada@gmail.com</td>
+        <td>Edit | Delete</td>
+    </tr>
+
+    <tr>
+        <td>David James</td>
+        <td>ST002</td>
+        <td>Accounting</td>
+        <td>200</td>
+        <td>david@gmail.com</td>
+        <td>Edit | Delete</td>
+    </tr>
+
+    <tr>
+        <td>Grace Williams</td>
+        <td>ST003</td>
+        <td>Economics</td>
+        <td>400</td>
+        <td>grace@gmail.com</td>
+        <td>Edit | Delete</td>
+    </tr>
+</tbody>
+            </table>
+            <footer>
+                <p>&copy; 2026 Student Management System. All rights reserved.</p>
+
+     <script src="script.js"></script>
+
+</body>

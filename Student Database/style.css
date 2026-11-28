@@ -1,0 +1,474 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+header {
+    background-color: #1e3a5f;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+nav {
+    background-color: #142b47;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+#dashboard {
+    padding: 30px;
+    text-align: center;
+}
+
+#dashboard h2 {
+    color: #1e3a5f;
+    margin-bottom: 20px;
+}
+
+#dashboard div {
+    display: inline-block;
+    background-color: white;
+    padding: 25px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    font-weight: bold;
+}
+#add-student {
+    background-color: white;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+#add-student h2 {
+    color: #1e3a5f;
+    margin-bottom: 20px;
+}
+
+#add-student form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#add-student input,
+#add-student select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+button {
+    background-color: #1e3a5f;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #142b47;
+}
+#student-records {
+    background-color: white;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+#student-records h2 {
+    color: #1e3a5f;
+    margin-bottom: 20px;
+}
+
+#student-records input,
+#student-records select {
+    padding: 10px;
+    margin: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+#students-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+#students-table th,
+#students-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+#students-table th {
+    background-color: #1e3a5f;
+    color: white;
+}
+
+#students-table tr:hover {
+    background-color: #f1f1f1;
+}
+footer {
+    background-color: #1e3a5f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+@media (max-width: 600px) {
+    #dashboard div {
+        display: block;
+        margin: 15px 0;
+    }
+
+    #add-student,
+    #student-records {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    #students-table {
+        font-size: 12px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.header-title {
+    text-align: left;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+#add-student form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+#add-student label {
+    font-weight: bold;
+}
+
+#add-student input,
+#add-student select {
+    width: 100%;
+}
+
+#add-student button {
+    width: fit-content;
+}
+#student-records {
+    overflow-x: auto;
+}
+
+#students-table {
+    min-width: 650px;
+}
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header-title {
+        text-align: center;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #add-student form {
+        grid-template-columns: 1fr;
+    }
+
+    #dashboard div {
+        display: block;
+    }
+
+    #students-table {
+        min-width: 650px;
+    }
+}
+.stat-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    width: 250px;
+    display: inline-block;
+    margin: 15px;
+    text-align: center;
+}
+
+.stat-icon {
+    font-size: 35px;
+}
+
+.stat-card h3 {
+    color: #1e3a5f;
+    margin: 10px 0;
+}
+
+.stat-card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1e3a5f;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+nav a {
+    display: inline-block;
+    cursor: pointer;
+    pointer-events: auto;
+}
+.section-heading {
+    background-color: transparent;
+    color: #1e3a5f;
+    padding: 10px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+.section-heading {
+    border-bottom: 2px solid #1e3a5f;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+.total-card {
+    border-top: 5px solid #2563eb;
+}
+
+.new-card {
+    border-top: 5px solid #16a34a;
+}
+
+.department-card {
+    border-top: 5px solid #9333ea;
+}
+#add-student-form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    max-width: 800px;
+}
+
+#add-student-form label {
+    font-weight: bold;
+    color: #1e3a5f;
+}
+
+#add-student-form input,
+#add-student-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#add-student-form button {
+    grid-column: 1 / -1;
+    width: fit-content;
+}
+#add-student-form button {
+    background-color: #2563eb;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#add-student-form button:hover {
+    background-color: #1e40af;
+    transform: translateY(-2px);
+}
+#students-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background-color: white;
+}
+
+#students-table th {
+    background-color: #1e3a5f;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+#students-table td {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+#students-table tr:hover {
+    background-color: #f0f5ff;
+}
+.edit-btn {
+    background-color: #2563eb;
+    color: white;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.delete-btn {
+    background-color: #dc2626;
+    color: white;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.edit-btn:hover {
+    background-color: #1e40af;
+}
+
+.delete-btn:hover {
+    background-color: #991b1b;
+}
+#student-records input,
+#student-records select {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    outline: none;
+    margin: 8px;
+}
+
+#student-records input:focus,
+#student-records select:focus {
+    border-color: #2563eb;
+}
+
+#filter-button {
+    background-color: #1e3a5f;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+@media (max-width: 600px) {
+    #add-student-form {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-card {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #student-records {
+        overflow-x: auto;
+    }
+
+    #students-table {
+        min-width: 650px;
+    }
+}
+/* Improve tablet and mobile responsiveness */
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header-title {
+        text-align: center;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #add-student-form {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-card {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    #student-records {
+        overflow-x: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 22px;
+    }
+
+    nav a {
+        font-size: 14px;
+        margin: 5px;
+    }
+
+    #dashboard,
+    #add-student,
+    #student-records {
+        padding: 15px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
